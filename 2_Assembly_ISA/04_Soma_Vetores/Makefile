@@ -1,7 +1,7 @@
 # Compila o lab: mingw32-make (Windows) ou make (Linux)
 # Precisa do arm-none-eabi-gcc no PATH
 
-NAME = soma_de_vetores
+NAME = soma_vetores
 BUILD = build
 CC = arm-none-eabi-gcc
 

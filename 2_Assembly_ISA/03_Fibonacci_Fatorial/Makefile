@@ -1,11 +1,11 @@
 # Compila o lab: mingw32-make (Windows) ou make (Linux)
 # Precisa do arm-none-eabi-gcc no PATH
 
-NAME = decisoes_e_lacos
+NAME = fibonacci_fatorial
 BUILD = build
 CC = arm-none-eabi-gcc
 
-SOURCES = main.c decisions.s system_stm32f0xx.c startup_stm32f030x6.s
+SOURCES = main.c fibonacci.s fatorial.s system_stm32f0xx.c startup_stm32f030x6.s
 OBJECTS = $(addprefix $(BUILD)/,$(addsuffix .o,$(basename $(SOURCES))))
 VPATH = st
 

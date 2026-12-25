@@ -31,7 +31,7 @@ Precisa do `arm-none-eabi-gcc` no PATH.
 mingw32-make
 ```
 
-No Linux, use `make`. O programa é gerado em `build/soma_de_vetores.elf`.
+No Linux, use `make`. O programa é gerado em `build/soma_vetores.elf`.
 
 ## Resultado esperado
 Este lab não usa nenhum módulo, só a placa e o ST-Link. Rode com o depurador, pare no `while (1)` e veja as variáveis:

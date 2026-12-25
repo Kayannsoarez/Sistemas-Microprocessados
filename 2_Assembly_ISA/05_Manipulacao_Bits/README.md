@@ -35,7 +35,7 @@ Precisa do `arm-none-eabi-gcc` no PATH.
 mingw32-make
 ```
 
-No Linux, use `make`. O programa é gerado em `build/manipulacao_de_bits.elf`.
+No Linux, use `make`. O programa é gerado em `build/manipulacao_bits.elf`.
 
 ## Resultado esperado
 Todas as variáveis de teste começam em `0xF0`. Este lab não usa nenhum módulo, só a placa e o ST-Link. Rode com o depurador, pare no `while (1)` e veja as variáveis:

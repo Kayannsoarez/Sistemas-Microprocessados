@@ -30,7 +30,7 @@ Precisa do `arm-none-eabi-gcc` no PATH.
 mingw32-make
 ```
 
-No Linux, use `make`. O programa é gerado em `build/fibonacci_e_fatorial.elf`.
+No Linux, use `make`. O programa é gerado em `build/fibonacci_fatorial.elf`.
 
 ## Resultado esperado
 Este lab não usa nenhum módulo, só a placa e o ST-Link. Rode com o depurador, pare no `while (1)` e veja as variáveis:
